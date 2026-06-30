@@ -1,0 +1,3 @@
+const supabaseUrl = 'https://zknptczrbhykprxsgaab.supabase.co';
+const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InprbnB0Y3pyYmh5a3ByeHNnYWFiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI3NzgwMDQsImV4cCI6MjA5ODM1NDAwNH0.DmnSc32VXf6WVPadI1-QJ7HtXVtIhabE-5nyJRcZKus';
+
