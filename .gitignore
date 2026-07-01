@@ -10,3 +10,6 @@ app/.pub-cache/
 app/ios/Pods/
 app/android/.gradle/
 *.log
+
+supabase/.temp/
+web/logo-bkn1.png
